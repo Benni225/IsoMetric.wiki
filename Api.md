@@ -1,5 +1,6 @@
 # IsoMetric
 Description:
+
 It's the mainclass. Every project need to create an instance of this class. It stores all layers and configurations of a project.
 
 ## Properties
