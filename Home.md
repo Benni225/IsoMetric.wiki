@@ -11,4 +11,20 @@ The next point is, that every image, every drawn tile and so on become a single 
 * AnimatedSprite
 * Billboard
 
+Here is a short example that shows the new resource management:
+
+    var app = new IsoMetric({
+        width: 640,
+        height: 480,
+        fullscreen: true
+    });
+    var ressources = app.ressources;
+    var layer = app.layers;
+    ressources.add("sprite", "../images/sprite.png", IsoRessource.IMAGE);
+
+    ressources.load().then(function () {
+        layer.add("firstLayer", 1);
+        layer.get("firstLayer").addObject("sprite", ressources.get("sprite"))
+    });
+
 I want to publish the new version of IsoMetric as fast as possible. But, please be patient. 
